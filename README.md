@@ -1,16 +1,19 @@
 ## Hi there 👋
 
-<!--
-**kxxzo/kxxzo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Kxxzo, a coding beginner based in France.
 
-Here are some ideas to get you started:
+I prefer building small project to enhance my skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+##
+
+### Tools & Techs
+
+- $(languages)
+- $(apps)
+
+##
+
+### More about me
+
+- I like animes 😎
+- I'm in nerd stuff 🤓
