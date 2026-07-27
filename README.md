@@ -1,8 +1,8 @@
-## Hi there 👋
+## Hello
 
 I'm Kxxzo, a coding beginner.
 
-I prefer building small project to enhance my skills.
+I code building small project to enhance my skills.
 
 ##
 
