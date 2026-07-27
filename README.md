@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I'm Kxxzo, a coding beginner based in France.
+I'm Kxxzo, a coding beginner.
 
 I prefer building small project to enhance my skills.
 
